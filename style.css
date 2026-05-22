@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: white;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* LOGO */
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+}
+
+/* HERO TEXT */
+.center {
+  height: 80vh;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 6vw, 5rem);
+  line-height: 1.2;
+}
+
+/* IMAGE SCROLL */
+.image {
+  min-width: 80%;
+  height: 250px;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* IMAGES */
+.img1 { background-image: url("images/Screenshot 2026-04-28 at 11.05.17 PM.png"); }
+.img2 { background-image: url("images/Screenshot 2026-04-28 at 11.05.21 PM.png"); }
+.img3 { background-image: url("images/Screenshot 2026-04-28 at 11.05.25 PM.png"); }
+.img4 { background-image: url("images/Screenshot 2026-04-28 at 11.05.32 PM.png"); }
+
+/* VIDEO */
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* HERO 2 */
+.hero1 {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-video1 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+/* FOOTER IMAGE */
+.cosmos {
+  width: 100%;
+  margin-top: 20px;
+}
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+/* reverse direction */
+.track.reverse {
+  animation-direction: reverse;
+}
+
+/* images */
+.strip {
+  height: 40px;
+  width: auto;
+  margin-right: 40px;
+}
+
+/* animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* responsive tweak */
+@media (max-width: 768px) {
+  .strip {
+    height: 25px;
+    margin-right: 20px;
+  }
+}
